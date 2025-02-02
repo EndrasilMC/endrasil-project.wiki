@@ -1,0 +1,1 @@
+- [TerraformGenerator; Getting Started, Using a World Management plugin](https://github.com/Hex27/TerraformGenerator/wiki/Getting-Started#using-a-world-management-plugin)
