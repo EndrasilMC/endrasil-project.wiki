@@ -1,3 +1,4 @@
 # Wiki Links to Config Support
-* [Hex27/TerraformGenerator](https://github.com/Hex27/TerraformGenerator)
-* [erikzimmermann/WarpSystem](https://github.com/erikzimmermann/WarpSystem-IssueTracker/wiki)
+* [Multiverse/Multiverse-Core/wiki(https://github.com/Multiverse/Multiverse-Core/wiki)
+* [Hex27/TerraformGenerator/wiki](https://github.com/Hex27/TerraformGenerator/wiki)
+* [erikzimmermann/WarpSystem/wiki](https://github.com/erikzimmermann/WarpSystem-IssueTracker/wiki)
