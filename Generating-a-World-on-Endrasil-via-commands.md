@@ -5,8 +5,8 @@ Required Plugins
 3. A World Prechunk Loader: Preferably Chunky
 
 ## First, Install Plugins
-Let the plugins create their default config.yml
-Specifically we're looking for terraformgenerator/config.yml
+Let the plugins create their default ```config.yml```
+Specifically we're looking for ```plugins/terraformgenerator/config.yml```
 
 ## Second, Configure TerraformGenerator Config.yml Generation Parameters
 - [TerraformGeneration; FAQ, Configuration](https://github.com/Hex27/TerraformGenerator/wiki/FAQ#configuration)
