@@ -10,7 +10,7 @@ Specifically we're looking for terraformgenerator/config.yml
 
 ## Second, Configure TerraformGenerator Config.yml Generation Parameters
 - [TerraformGeneration; FAQ, Configuration](https://github.com/Hex27/TerraformGenerator/wiki/FAQ#configuration)
-## Biome Size
+### Biome Size
 To adjust how "wide" or big a biome is, modify the ```biomesection-bitshifts:``` ```(value)```. The biome size operates on a 2^X
 
 "Q: How can I increase Biome size?
@@ -19,6 +19,9 @@ A: Increase biome.biomesection-bitshifts in config. By default (with a value of 
 
 _TerraformGenerator Dev, Hex27_
 
+### Biome Height
 
-## Second Follow:
+
+## Third, Run Multiverse World Generation Command
 - [TerraformGenerator; Getting Started, Using a World Management plugin](https://github.com/Hex27/TerraformGenerator/wiki/Getting-Started#using-a-world-management-plugin)
+Run the command ```/mvcreate (name of world) normal -g TerraformGenerator```
