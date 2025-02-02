@@ -24,4 +24,5 @@ _TerraformGenerator Dev, Hex27_
 
 ## Third, Run Multiverse World Generation Command
 - [TerraformGenerator; Getting Started, Using a World Management plugin](https://github.com/Hex27/TerraformGenerator/wiki/Getting-Started#using-a-world-management-plugin)
+
 Run the command ```/mvcreate (name of world) normal -g TerraformGenerator```
