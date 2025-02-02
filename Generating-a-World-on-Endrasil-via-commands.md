@@ -16,6 +16,7 @@ To adjust how "wide" or big a biome is, modify the ```biomesection-bitshifts:```
 "Q: How can I increase Biome size?
 
 A: Increase biome.biomesection-bitshifts in config. By default (with a value of 7), one biome section is 128 (2 pow 7) blocks wide. You cannot increase this number by too much, the plugin tries to optimise generation based on section size. That means that there exists an upper bound based on how much memory the server has. I recommend that you only change this value by 1 or 2."
+
 _TerraformGenerator Dev, Hex27_
 
 
