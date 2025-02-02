@@ -9,9 +9,15 @@ Let the plugins create their default config.yml
 Specifically we're looking for terraformgenerator/config.yml
 
 ## Second, Configure TerraformGenerator Config.yml Generation Parameters
-https://github.com/Hex27/TerraformGenerator/wiki/FAQ#configuration
+- [TerraformGeneration; FAQ, Configuration](https://github.com/Hex27/TerraformGenerator/wiki/FAQ#configuration)
 ## Biome Size
-- https://github.com/Hex27/TerraformGenerator/wiki/FAQ#configuration
+To adjust how "wide" or big a biome is, modify the ```biomesection-bitshifts:``` ```(value)```. The biome size operates on a 2^X
+
+"Q: How can I increase Biome size?
+
+A: Increase biome.biomesection-bitshifts in config. By default (with a value of 7), one biome section is 128 (2 pow 7) blocks wide. You cannot increase this number by too much, the plugin tries to optimise generation based on section size. That means that there exists an upper bound based on how much memory the server has. I recommend that you only change this value by 1 or 2."
+_TerraformGenerator Dev, Hex27_
+
 
 ## Second Follow:
 - [TerraformGenerator; Getting Started, Using a World Management plugin](https://github.com/Hex27/TerraformGenerator/wiki/Getting-Started#using-a-world-management-plugin)
