@@ -1,6 +1,11 @@
-# Simple Currency
+# Simple Shop & Economy
+# ChestShop
+# Shop
+# Simple Shop w/Barter
+## Shop
 # Multi-Currency Item/Virtual/Mixed/EXP Economy Support
-## VaultUnlocked
-## The New Economy
-## QuickShop-Hikari
+## ProtocolLib | Dependency
+## VaultUnlocked | Dependency
+## The New Economy | Currency
+## QuickShop-Hikari | Shop
 # Donor Currency or Point Shop
