@@ -1,3 +1,5 @@
+The plugins recommended focus on TownyAdvanced compatibility.
+
 ## Simple Shop & Economy
 ### ChestShop
 ### Shop
