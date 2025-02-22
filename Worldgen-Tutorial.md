@@ -1,16 +1,18 @@
-# Primary Method: TerraformGenerator
+# Generating a World via Commands & Plugins
+
+## Primary Method: TerraformGenerator
 Required Plugins
 1. TerraformGenerator
 2. A World Generation Plugin: Preferably Multiverse-Core 
 3. A World Prechunk Loader: Preferably Chunky
 
-## First, Install Plugins
+### First, Install Plugins
 Let the plugins create their default ```config.yml```
 Specifically we're looking for ```plugins/terraformgenerator/config.yml```
 
-## Second, Configure TerraformGenerator Config.yml Generation Parameters
+### Second, Configure TerraformGenerator Config.yml Generation Parameters
 - [TerraformGeneration; FAQ, Configuration](https://github.com/Hex27/TerraformGenerator/wiki/FAQ#configuration)
-### Biome Size
+#### Biome Size
 To adjust how "wide" or big a biome is, modify the ```biomesection-bitshifts:``` ```(value)```. The biome size operates on a 2^X
 
 "Q: How can I increase Biome size?
