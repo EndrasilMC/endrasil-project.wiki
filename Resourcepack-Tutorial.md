@@ -1,7 +1,7 @@
 # Creating a Custom Weapon Texture
 
-
-`File Structure
+##File Structure
+```
 (resourcepack name).zip
 ⊢pack.png
 ⊢pack.mcmeta
@@ -14,4 +14,4 @@ __⨽models
 ___⨽item
 ____⨽(the mc item you are overriding, ex: wooden_axe).json
 ____⨽(custom_model_texture).json
-`
+```
