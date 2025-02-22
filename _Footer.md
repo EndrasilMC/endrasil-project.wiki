@@ -10,4 +10,7 @@ __⨽textures
 ___⨽item
 ____⨽(custom_model_texture.png)
 __⨽models
+___⨽item
+____⨽(the mc item you are overriding, ex: wooden_axe)
+____⨽(custom_model_texture).json
 ```
