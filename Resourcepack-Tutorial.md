@@ -21,7 +21,8 @@ ____⨽(custom_model_texture).json
 The pack.png can support any 16x16, 32x32, 64x64 or higher resolution image
 
 ### pack.mcmeta configuration
-```{
+```
+{
   "pack": {
     "pack_format": 34,
     "description": "Endrasil Example Resourcepack"
