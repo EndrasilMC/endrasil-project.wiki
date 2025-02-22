@@ -39,4 +39,65 @@ The `34` in `"pack_format":` represents a 1.21.1+ resourcepacks. If its another 
 ## 3. minecraft folder
 Inside the minecraft folder will be two file folders, textures and models. Textures control the .png textures a model will use. models controls the .json that assign the correct texture png to an item and controls how the item is modeled (scaled, view in first-person left/right or third-person, and translated [x,y,z axis]).
 
-In the example `resourcepack.zip`, you may see `wooden_greataxe32x32.png` in the `assets\minecraft\textures\item` folder and the `wooden_axe.json` & `wooden_greataxe32x32.json` files in the `assets\minecraft\models\item` folders respectively.
+You will also see the following files, `wooden_greataxe32x32.png` in the `assets\minecraft\textures\item` folder and the `wooden_axe.json` & `wooden_greataxe32x32.json` files in the `assets\minecraft\models\item` folders respectively. These two file paths will be the location for any of your textures and custom .json files.
+
+## 4. texture\item\(custom_model_texture).png
+
+### (custom_model_texture).png
+
+## 5. models\item\(mc item).json and (custom_model_texture).json
+
+### (mc item).json
+```
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "minecraft:item/wooden_axe"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 33
+      },
+      "model": "minecraft:item/wooden_greataxe32x32"
+    }
+  ]
+}
+```
+
+### (custom_model_texture).json
+```
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "minecraft:item/wooden_greataxe32x32"
+  },
+	"display": {
+        "ground": {
+            "rotation": [ 0, 0, 0 ],
+            "translation": [ 0, 3, 0],
+            "scale":[ 1, 1, 1 ]
+        },
+        "fixed": {
+            "rotation": [ 0, 0, 0 ],
+            "translation": [ 0, 0, 0],
+            "scale":[ 1, 1, 1 ]
+        },
+        "thirdperson_righthand": {
+            "rotation": [ 0, 270, 40 ],
+            "translation": [ 0, 0, 2 ],
+            "scale": [ 2.0, 2.0, 2.0 ]
+        },
+        "firstperson_righthand": {
+            "rotation": [ 0, 270, 40 ],
+            "translation": [ 0, 0, 2 ],
+            "scale": [ 2.0, 2.0, 2.0 ]
+        },
+        "firstperson_lefthand": {
+            "rotation": [ 0, 270, 40 ],
+            "translation": [ 0, 0, 2 ],
+            "scale": [ 2.0, 2.0, 2.0 ]
+        }
+    }
+}
+```
