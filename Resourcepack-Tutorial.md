@@ -32,9 +32,11 @@ The pack.png can support any 16x16, 32x32, 64x64 or higher resolution image
   }
 }
 ```
-The pack.mcmeta file is required in order to determine what the resourcepack is. You can copy the resourcepack from a minecraft version to use as a template for your own custom resourcepack.
+The pack.mcmeta file is required in order to determine what the resourcepack is. You can copy the resourcepack from a vanilla default minecraft.jar (or from %appdata%) of the version you wish to use as a template for your own custom resourcepack. *WARNING* Older version may have some different configuration rules and are not covered in this guide.
 
 The `34` in `"pack_format":` represents a 1.21.1+ resourcepacks. If its another value, the resourcepack may present with a red highlight in the resourcepack menu to inform the player that it is not compatible with the MC version they are using
 
 ## 3. minecraft folder
-Inside the minecraft folder will be two file folders, textures and models. Textures control the png textures a model will use. models controls the .json that assign the correct texture png to an item and controls how the item is modeled (scaled, view in first-person left/right or third-person, and translated [x,y,z axis] )
+Inside the minecraft folder will be two file folders, textures and models. Textures control the .png textures a model will use. models controls the .json that assign the correct texture png to an item and controls how the item is modeled (scaled, view in first-person left/right or third-person, and translated [x,y,z axis]).
+
+In the example `resourcepack.zip`, you may see `wooden_greataxe32x32.png` in the `assets\minecraft\textures\item` folder and the `wooden_axe.json` & `wooden_greataxe32x32.json` files in the `assets\minecraft\models\item` folders respectively.
