@@ -21,7 +21,7 @@ ____⨽(custom_model_texture).json
 ## 2. assets folder
 
 ### pack.png
-The pack.png can support any 16x16, 32x32, 64x64 or higher resolution image
+The pack.png can support any 16x16, 32x32, 64x64 or higher resolution image.
 
 ### pack.mcmeta configuration
 ```
@@ -41,11 +41,14 @@ Inside the minecraft folder will be two file folders, textures and models. Textu
 
 You will also see the following files, `wooden_greataxe32x32.png` in the `assets\minecraft\textures\item` folder and the `wooden_axe.json` & `wooden_greataxe32x32.json` files in the `assets\minecraft\models\item` folders respectively. These two file paths will be the location for any of your textures and custom .json files.
 
-## 4. texture\item\(custom_model_texture).png
+## 4. assets\minecraft\textures\item\(custom_model_texture).png
+Here in `assets\minecraft\textures\item` you can store the .png or animiated.png files here. (animated.png and png.mcmeta will be covered in another guide). Make sure that the .png file is correctly named and has no spaces (you can use _ to space). Otherwise the the .json won't call the correct texture.
 
 ### (custom_model_texture).png
+The (custom_model_texture).png can support any 16x16, 32x32, 64x64 or higher resolution image. It can also support an animated.png with a png.mcmeta file. I recommend looking at an animated resourcepack to understand how they work.
 
-## 5. models\item\(mc item).json and (custom_model_texture).json
+## 5. assets\minecraft\models\item\(mc item).json and (custom_model_texture).json
+Here in `assets\minecraft\models\item` you can store the .json files that modify your minecraft items to assign the correct .png to a `custom model data` value. Be careful to make sure that every texture has a unique `custom model data` otherwise there will be a texture conflict and it won't work.
 
 ### (mc item).json
 ```
