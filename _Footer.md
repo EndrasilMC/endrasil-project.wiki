@@ -1,6 +1,6 @@
 
 
-`File Structure
+```File Structure
 (resourcepack name).zip
 ⊢pack.png
 ⊢pack.mcmeta
@@ -10,4 +10,4 @@ __⨽textures
 ___⨽item
 ____⨽(custom_model_texture.png)
 __⨽models
-`
+```
