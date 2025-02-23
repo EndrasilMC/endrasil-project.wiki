@@ -1,7 +1,8 @@
 # (Basic) Creating a Custom Weapon 2D Texture (1.21.1+)
 To create your own texture, either 2D or 3D, requires you understand how Minecraft organizes its texture and resourcepack data. In this guide we will focus on the basics of applying a custom 2D texture over an item. In practice, this guide is applicable to not just weapons, but all items and creating your own custom resourcepack.
 
-You can download an example resourcepack to follow along with the guide. [Endrasil MC Google Drive: example resourcepack.zip](https://drive.google.com/file/d/1GE0wFUyE0rC3x0oyfMDiBi5zomEMUmzw/view?usp=sharing)
+You can download an example resourcepack to follow along with the guide. 
+[Endrasil MC Google Drive: example resourcepack.zip](https://drive.google.com/file/d/1GE0wFUyE0rC3x0oyfMDiBi5zomEMUmzw/view?usp=sharing)
 
 ## 1. File Structure
 All resourcespacks should follow this file structure convention. When working with Oraxen, ItemAdder, or custom item plugin, they will store their resources in the same way. Get familiar with this file structure and it'll help with troubleshooting or fixing broken textures and or resourcepacks.
